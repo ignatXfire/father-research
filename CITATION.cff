@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or discuss this research snapshot, please cite it using the metadata below."
+type: software
+title: "FATHER: research statement and executable Lean probes (v0.1)"
+abstract: "A research program on computational intelligence: how a finite computational process can discover the limits of its own representations and verification methods, revise them, and decide whether changing its own algorithms is worthwhile. This snapshot contains the research statement, claim-to-evidence map, limits, and selected Lean 4 probes."
+authors:
+  - family-names: Makharynskyi
+    given-names: Ignat
+    alias: ignatXfire
+    website: "https://github.com/ignatXfire"
+version: "0.1.0"
+date-released: "2026-12-24"
+url: "https://github.com/ignatXfire/father-research"
+license: "Apache-2.0"
+keywords:
+  - computational intelligence
+  - self-improving systems
+  - formal methods
+  - Lean 4
+  - probabilistic reasoning
+  - verification
+  - uncertainty

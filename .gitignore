@@ -1,0 +1,17 @@
+# Lean / Lake build artifacts
+.lake/
+*.olean
+*.ilean
+*.o
+*.so
+*.dylib
+
+# Logs and replication output
+replication/logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

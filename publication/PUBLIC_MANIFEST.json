@@ -1,0 +1,544 @@
+﻿{
+    "name":  "FATHER public research snapshot",
+    "version":  "0.1.0",
+    "date":  "2026-12-24",
+    "authors":  [
+                    "Ignat Makharynskyi (@ignatXfire)"
+                ],
+    "license":  "Apache-2.0",
+    "file_count":  106,
+    "total_bytes":  460155,
+    "note":  "This manifest excludes itself. It records the public snapshot files, not any private databases, chats, or runtime data.",
+    "files":  [
+                  {
+                      "path":  ".github/ISSUE_TEMPLATE/research-finding.md",
+                      "bytes":  671,
+                      "sha256":  "03f860e8cbb680a87422519dda8ea1b510c37367cd6571409a7ca6c6f3b2af75"
+                  },
+                  {
+                      "path":  ".github/PULL_REQUEST_TEMPLATE.md",
+                      "bytes":  728,
+                      "sha256":  "3daed2b43a0304cd449ab9a85c06d674e7631fb49789c328ed652d815119d4af"
+                  },
+                  {
+                      "path":  ".gitignore",
+                      "bytes":  176,
+                      "sha256":  "ffa830db78fa6569a9c272d69b57a5156a7a3c326ad13781c6390a49a9dff94b"
+                  },
+                  {
+                      "path":  "AUTHORS.md",
+                      "bytes":  1304,
+                      "sha256":  "2f8d8bd97807a2c9bcfdb6f41559601667fa9914827a81b5f5924f0beb37518e"
+                  },
+                  {
+                      "path":  "CITATION.cff",
+                      "bytes":  966,
+                      "sha256":  "45400dca133bc0de2892d818d5062f44ac31521592556b4181ef0c811d501967"
+                  },
+                  {
+                      "path":  "CLAIMS.md",
+                      "bytes":  8411,
+                      "sha256":  "fc8897fc5ba35f39aa0642c8dfb2d3d5e2d264c2c00328fa9623debe8a579ab3"
+                  },
+                  {
+                      "path":  "CONTRIBUTING.md",
+                      "bytes":  1458,
+                      "sha256":  "9aea15464ad3a17d5f96032f635b0d96308423379f9b8b13c758e1a285e55906"
+                  },
+                  {
+                      "path":  "docs/PRINCIPLES.md",
+                      "bytes":  3610,
+                      "sha256":  "9f06afb92254c187102081cffac70ec73e339c4a13e115be57acd8b028371b7f"
+                  },
+                  {
+                      "path":  "docs/PROBES.md",
+                      "bytes":  3947,
+                      "sha256":  "54b9af933573f1b630cc54c5b9d8600f44540dae0955dd31e062b7911ae76765"
+                  },
+                  {
+                      "path":  "docs/source-ru/ANTI_IMPROVEMENT.md",
+                      "bytes":  3727,
+                      "sha256":  "4a56278e7e7404f1b502c22639b39ff244e348c902921315103bc9d2229a3f3b"
+                  },
+                  {
+                      "path":  "docs/source-ru/APPROVED_DECISIONS.md",
+                      "bytes":  5209,
+                      "sha256":  "db89d91f8aa348d1dbe094a2c1a9965b2e3d3b4d6536019680ceeff6b1db064e"
+                  },
+                  {
+                      "path":  "docs/source-ru/FORMAL_CLAIMS.md",
+                      "bytes":  2511,
+                      "sha256":  "1f4ddb2628d24f442a4211ded53c9f31792197a7a818628679f4ddc57a6201c1"
+                  },
+                  {
+                      "path":  "docs/source-ru/LOCKED_DECISIONS.md",
+                      "bytes":  1868,
+                      "sha256":  "838da4aa807ce65291136373cf7884e5ef848c01621a8249d70b7939cbd61c8c"
+                  },
+                  {
+                      "path":  "docs/source-ru/PHILOSOPHY.md",
+                      "bytes":  6917,
+                      "sha256":  "02820cfafff423c8327a59c2315a8256c226cc33aa728e324349d1cb1366756f"
+                  },
+                  {
+                      "path":  "docs/source-ru/PROOF_POLICY.md",
+                      "bytes":  1891,
+                      "sha256":  "8bb583aae22d5a4930f64697c7be5fcf50d9f3f2828bd661f0d0c74d14e7feb6"
+                  },
+                  {
+                      "path":  "docs/source-ru/TRUST_BOUNDARY.md",
+                      "bytes":  1630,
+                      "sha256":  "bf77a45defe2a4f81d84f68dcaa977b8bb57522758fad0939ffbcfa797d3beb3"
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "bytes":  11358,
+                      "sha256":  "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+                  },
+                  {
+                      "path":  "LIMITATIONS.md",
+                      "bytes":  4572,
+                      "sha256":  "3241c24b6e92fec840177e8c7f92b3ffab3836388c2538bc7361a88004284f84"
+                  },
+                  {
+                      "path":  "PRIVACY.md",
+                      "bytes":  678,
+                      "sha256":  "504cfc2c4ec67d15f5dbe5faf2cb6450481dd271dcbe032a150d3b26c0b80f4d"
+                  },
+                  {
+                      "path":  "probes/lean-core/BoundedTests.lean",
+                      "bytes":  2002,
+                      "sha256":  "265e6c19f09a611b3360f71a34856b4f3bc62c57b1f19cb1032cf1b7d83ad000"
+                  },
+                  {
+                      "path":  "probes/lean-core/CompositionMain.lean",
+                      "bytes":  93,
+                      "sha256":  "c2cc2c5b7de1afcdb9789a5de6211ad43b0b6d81a35367b3c072feffe554afd3"
+                  },
+                  {
+                      "path":  "probes/lean-core/CompositionTests.lean",
+                      "bytes":  5311,
+                      "sha256":  "01ffce133fa6672158252fac55d1bc313953ae80dc1760a614afb4f06415263e"
+                  },
+                  {
+                      "path":  "probes/lean-core/ContinuousMain.lean",
+                      "bytes":  77,
+                      "sha256":  "54a793591ade3ea6f663fff6b7866130ae1f1cbba341f22ba454220534021b6a"
+                  },
+                  {
+                      "path":  "probes/lean-core/DAGTests.lean",
+                      "bytes":  2251,
+                      "sha256":  "f594b5f04b036c1a75198524f3687279fba9c54f6e6d8a3915b775926972d827"
+                  },
+                  {
+                      "path":  "probes/lean-core/EvidenceMain.lean",
+                      "bytes":  87,
+                      "sha256":  "de0dbd13e36dc70cdc6379ddea4620daf4b2a61ca7ddd54bcf23847b95ac9690"
+                  },
+                  {
+                      "path":  "probes/lean-core/ExperienceTests.lean",
+                      "bytes":  10342,
+                      "sha256":  "89eea249aea5457a157390b21a22c86470f4979b51d5bb1fc91622c1d80af5ab"
+                  },
+                  {
+                      "path":  "probes/lean-core/Father.lean",
+                      "bytes":  319,
+                      "sha256":  "94ad5c2fba260e4698ff5425d25cbf9710651920a086cb0ce3c45a2c3afdc81b"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Continuous/Runtime.lean",
+                      "bytes":  32022,
+                      "sha256":  "ec3993f7663743d7b583cc5c2d65f83697915cc439d482c2dae66e0a8488a215"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Core/EvidenceUpdate.lean",
+                      "bytes":  22128,
+                      "sha256":  "e40ed7a5bf1a13de9fca88b48941b5b886df7919ec76cbb9f5b4b1843520b7a0"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Core/GoalNeutral.lean",
+                      "bytes":  642,
+                      "sha256":  "23cb49993d7b4ed2cde831ed8e8add4c30e3894746ecdaf0698055d5e47babb8"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Core/Provenance.lean",
+                      "bytes":  1673,
+                      "sha256":  "c2e399a49a386a485d425073ae1467886164adba64afac6c366fe09d206961fe"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Core/Simplicity.lean",
+                      "bytes":  782,
+                      "sha256":  "540c19a0f620d766f9f3de389c0aa8dc755c7ad4919c3fc314ffcec0642cf5d6"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Core/Types.lean",
+                      "bytes":  862,
+                      "sha256":  "80ec79e9840b7c65d7583d4d37f97e0f2c190f3392270e2960670325803e0422"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Core/Update.lean",
+                      "bytes":  1524,
+                      "sha256":  "89df337f10228e392b8cb799eb9e8253ebd89c5651cb823aa9a387577eb18fa4"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Experience/Deterministic.lean",
+                      "bytes":  4371,
+                      "sha256":  "dbc800cee61744381b205a697c0fffa299d7a40ccc44202cebb0e90201de5c40"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Experience/State.lean",
+                      "bytes":  15569,
+                      "sha256":  "58ab8367a207a26c9b173cced84b1af621524e2edd17e145434399e99925f9ba"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Experience/Support.lean",
+                      "bytes":  5700,
+                      "sha256":  "a082c29129a8e152bc1331f4165806dbccde322d22e848d0dd49c363a5760e2e"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Experiment/Composition.lean",
+                      "bytes":  10973,
+                      "sha256":  "61e2fadbb5a7d9fcd02015feb43e599a4163e46af2565943c566885fa560af8f"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Experiment/Evidence.lean",
+                      "bytes":  4070,
+                      "sha256":  "c1ab1b47180263e2e0907e7558401e2a822eab52122dd196c5453bee95204f95"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Experiment/Reuse.lean",
+                      "bytes":  20577,
+                      "sha256":  "ccc0bbfa54f19128346b57504eb6aea393ad895725778cc7121f30bec9a7138f"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Experiment/Run.lean",
+                      "bytes":  2396,
+                      "sha256":  "0a034cfb07436b3d69377b7f42879f6c611f40aef299e43728c8da2fd68c0aaf"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Inference/FiniteReplay.lean",
+                      "bytes":  7333,
+                      "sha256":  "673e416470404ddb69e93e01ebaf9ee25831baecbce341bc405417bb6798603f"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Inference/TraceTable.lean",
+                      "bytes":  4190,
+                      "sha256":  "e728de0d5270f3f6140eeb163e8fd699eee59254c60184e132e4b187ed7402c8"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Kernel.lean",
+                      "bytes":  6281,
+                      "sha256":  "4bbf5f502148210acd5a9d9ddff375cb382563ae8c554a1cc88424728c2ea46e"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/DAG.lean",
+                      "bytes":  4413,
+                      "sha256":  "23b60e62780481dbdcc8e76518a84108d338dfc70763d550cd4d1e0a2c6226b2"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/DAGJson.lean",
+                      "bytes":  3363,
+                      "sha256":  "2dabc2597b857926f872b19e8bf9e428fbb2726be19fd4fbe349b4ac65ca48bc"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/Expr.lean",
+                      "bytes":  1593,
+                      "sha256":  "8a35309836825f11a7243d1bea8e42f034d9b38cb0a95f3d6adfdc25b00193bf"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/SemanticIdentity.lean",
+                      "bytes":  1728,
+                      "sha256":  "0e36e9f3b621194faa00ecb2ea30eca0d96b2277c528c660d8c7509e6078b2a0"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/Term.lean",
+                      "bytes":  8311,
+                      "sha256":  "544a53f71d47097fbfae3e45a99c7e4739c7344ae1dc63b513924472b51ac4d8"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/TermCode.lean",
+                      "bytes":  4605,
+                      "sha256":  "526868b48e9ab29c12d874b4ffc72829ec54fc5a51a6b7e07302158806d1e2ae"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/TermEvidence.lean",
+                      "bytes":  1195,
+                      "sha256":  "2b04635fabbed4ace716952fbb7792f5350e5464e2f6561916cad429adfd5560"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/TermExecution.lean",
+                      "bytes":  3374,
+                      "sha256":  "bfe8e6714db95363cc221be55d6a75555221402bc713f08200b45827fa186232"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Language/TermMeta.lean",
+                      "bytes":  2918,
+                      "sha256":  "2833be15fe3df3861ce70f5e431dedc76c6d59f3f4246a5c58d29b07f9c49caf"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/OpaquePagedKernel.lean",
+                      "bytes":  2480,
+                      "sha256":  "75c549095f760bc9e39930fdd7be89147dc66997eb6fd565db6eedfa2cd7dcfa"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/PagedKernel.lean",
+                      "bytes":  10071,
+                      "sha256":  "9fd29af7199a70782fc47db069100aa0deeefe4bfe67accbadbb7dc59a6bf23e"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/CanonicalCodes.lean",
+                      "bytes":  5280,
+                      "sha256":  "bed91e3d7863a29b10099900e8caca696ab9b52d93294967544bc7390ee0da90"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Certificate.lean",
+                      "bytes":  7584,
+                      "sha256":  "a70654dfa4305bba4c65f90903515b85b191f181313ac48985b0d959e36eaff4"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Compact.lean",
+                      "bytes":  3223,
+                      "sha256":  "a5ee6184f568ad3c7df3b83134b0d999e870220f732bd2e16b62edb7f4a1ffda"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/CountableMixture.lean",
+                      "bytes":  3119,
+                      "sha256":  "80611e49d13243093a27a876b97ac3b185173a2fdcb92604cc28fb4b2ad13394"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/CutConditioning.lean",
+                      "bytes":  3337,
+                      "sha256":  "03862380ec2356f0bbb4e2524a7ac87289604e091e1fc2189510103ec9fe7a99"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Kraft.lean",
+                      "bytes":  9690,
+                      "sha256":  "bc6f68f9d2d4a2bf1b4e3b98307b0c3e11fa988a2d19f651489af4fabbefa1eb"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/OpenSearch.lean",
+                      "bytes":  5871,
+                      "sha256":  "b66cc1373eb9980ae83a55b57787a3815a63cf47cad9476dbcec28f9f45107bb"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Paged.lean",
+                      "bytes":  16693,
+                      "sha256":  "ee38fe2922ca5046d2ed3fa3ea0856ee8f4e834d7d5b8dcd3a2942e072646d84"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/ProgramSemantics.lean",
+                      "bytes":  6364,
+                      "sha256":  "8d5d8ca6320bcef681d3a4ea73da8139b8fb6ee92d746cd6781d55b725813689"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Refinement.lean",
+                      "bytes":  8282,
+                      "sha256":  "6474135f99bdb8ad3ee5b2772e666d90951cc6e21c17f7024fe140bd4d5c1e3b"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Scoring.lean",
+                      "bytes":  3559,
+                      "sha256":  "3c4edced11d66d1580d2131267294127bdbcc566cdda1126cf8f64ce3ff65545"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Semimeasure.lean",
+                      "bytes":  8834,
+                      "sha256":  "b26c1453ea9e700d4f386567d855ecfd02fc3f261f203cc3b0322300858537cf"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Streaming.lean",
+                      "bytes":  7437,
+                      "sha256":  "b42fe80ad358e7fed11d4ced582cf5cab021328df814a4d37c3f867f10c31863"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/Uniform.lean",
+                      "bytes":  6179,
+                      "sha256":  "8c6af16edbf467f1d09de7a646f122291915947fc0b20fd511ae9612aa2932bd"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Probability/UniformCertificate.lean",
+                      "bytes":  6618,
+                      "sha256":  "f6374a34888af54cc84d1c0e07ebe3c96e05cd0c6fbacd90717a37f2a007911d"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Search/Bounded.lean",
+                      "bytes":  5630,
+                      "sha256":  "d8154357b2f35037ca94863cfe58580b026cdb6e0d97fd81399d1b4445a40377"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Search/Composition.lean",
+                      "bytes":  4289,
+                      "sha256":  "d7516cca7533d7c0ded27b33b5c032bd69e6f8c36d00b0e995876d056c407cc3"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Search/Enumerate.lean",
+                      "bytes":  1622,
+                      "sha256":  "dcd27fc90e6460307f1b8be2ea011b56e1a6effca9cbf40abcf86e7cc3c85013"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/Search/Reuse.lean",
+                      "bytes":  3298,
+                      "sha256":  "7e1a2ae59242a019018ddcf04fcca4c894730d4ec5a6ae3a7d1442df44b6f404"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/StreamKernel.lean",
+                      "bytes":  3567,
+                      "sha256":  "d069d3621d78d3e3fbcb4ffd625d377f6f5494739b3ef190fc8c54574894f030"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/UnifiedKernel.lean",
+                      "bytes":  12577,
+                      "sha256":  "a9da4b77f72465ef1138bef60249335f3c564f179554db17bb586fba746925c0"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/World/Causality.lean",
+                      "bytes":  1177,
+                      "sha256":  "2c6353dd7b76bd0fbbd61108bc5f068705cc56069ba23536b5017d8af25caa00"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/World/CompositionFixture.lean",
+                      "bytes":  1285,
+                      "sha256":  "0889d7f60858f8f04eede01fc6b5831a014595eb98b36affebc687fe0bc075f3"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/World/Grid.lean",
+                      "bytes":  1523,
+                      "sha256":  "75428d8eb7c056c484d437f0e31d66379225899336236b6c193e1c785f035c59"
+                  },
+                  {
+                      "path":  "probes/lean-core/father/World/ReuseFixture.lean",
+                      "bytes":  3110,
+                      "sha256":  "9f6d693c3de86db0cc7fbddaa21dd0c8ca423f57f88cb389dfd3c7a858c0b6db"
+                  },
+                  {
+                      "path":  "probes/lean-core/FullKernelMain.lean",
+                      "bytes":  75,
+                      "sha256":  "2e2f36656e1c2f9500fc32bfc450a76036cb8b448428611062e18b034839c1ef"
+                  },
+                  {
+                      "path":  "probes/lean-core/KernelMain.lean",
+                      "bytes":  62,
+                      "sha256":  "375e4c54d410069fb0723a5f40044e099e410c3a221af123b2203777d25b544f"
+                  },
+                  {
+                      "path":  "probes/lean-core/lakefile.lean",
+                      "bytes":  1961,
+                      "sha256":  "1b6d8391c4c5f4def75aeda3393138bc740f6bdf536799b6b321276c9acd31bb"
+                  },
+                  {
+                      "path":  "probes/lean-core/lake-manifest.json",
+                      "bytes":  138,
+                      "sha256":  "f85d886ffc8cff937b038a42f8830b32fd396141b3ee60c1d1be6e1e98ec5d7f"
+                  },
+                  {
+                      "path":  "probes/lean-core/LambdaTests.lean",
+                      "bytes":  2705,
+                      "sha256":  "443d570aa5f1cc2fb7d0a316a70434fb8af73ba32cccbdb42757093451bd75d7"
+                  },
+                  {
+                      "path":  "probes/lean-core/lean-toolchain",
+                      "bytes":  25,
+                      "sha256":  "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+                  },
+                  {
+                      "path":  "probes/lean-core/Main.lean",
+                      "bytes":  74,
+                      "sha256":  "63894df32959c5010129466aab055bf297893370396f1b344a6f1268fd8195a1"
+                  },
+                  {
+                      "path":  "probes/lean-core/OpaquePagedKernelMain.lean",
+                      "bytes":  85,
+                      "sha256":  "4b610d2ae6befc395b968161f8719e571798a7f5f3965ed95de383422abb37cc"
+                  },
+                  {
+                      "path":  "probes/lean-core/PagedKernelMain.lean",
+                      "bytes":  71,
+                      "sha256":  "84fe3b3b72f4618f1226b98b8ddbdf0b9a0b7352bcd2446464b91eae581fe6b2"
+                  },
+                  {
+                      "path":  "probes/lean-core/README.md",
+                      "bytes":  4102,
+                      "sha256":  "a4d565f993017b2d6b51ccc9b7a76c917b307b826a94dcc4a33bd8d9ea5f8242"
+                  },
+                  {
+                      "path":  "probes/lean-core/ReuseFixtureMain.lean",
+                      "bytes":  87,
+                      "sha256":  "b7e65d16683f9af550797a6c4b784b6815d8241a5346b9b437e6f489c51805c7"
+                  },
+                  {
+                      "path":  "probes/lean-core/ReuseMain.lean",
+                      "bytes":  80,
+                      "sha256":  "d93295c498a6df3c27d9a4c339db21421767246bb1462c35aab2a379af9bf7f0"
+                  },
+                  {
+                      "path":  "probes/lean-core/ReuseTests.lean",
+                      "bytes":  4278,
+                      "sha256":  "220afc0b17ecea9e61d43f34f55a1d61ecd21f25e97c48b9a505992e88a077b0"
+                  },
+                  {
+                      "path":  "probes/lean-core/StreamKernelMain.lean",
+                      "bytes":  73,
+                      "sha256":  "1c2ffbea21c756553504886ac2fe1e790ab817a5c5290acc536ca67365f3ce7e"
+                  },
+                  {
+                      "path":  "probes/lean-core/System/pure_bootstrap.c",
+                      "bytes":  425,
+                      "sha256":  "40f41c54bc3c0b8ae3e9095e4df290caf94b8e37c7ea8e914706f5854b7eb8b0"
+                  },
+                  {
+                      "path":  "probes/lean-core/Tests.lean",
+                      "bytes":  4116,
+                      "sha256":  "890baf91f850949c855ad497efab178b3596d33b90dae243f1a714ecba5d6b2e"
+                  },
+                  {
+                      "path":  "publication/HISTORICAL_RESULTS.md",
+                      "bytes":  4738,
+                      "sha256":  "77059700ce947618c11dbb52250b3446e364d323ded6e466ba3dd776034af2f1"
+                  },
+                  {
+                      "path":  "publication/SCOPE.md",
+                      "bytes":  1710,
+                      "sha256":  "87ba703dfcdcb0a3ffde3feb9ad8c214349b9968d4a20f7a7420b0a7e442aaf1"
+                  },
+                  {
+                      "path":  "publication/VALIDATION.md",
+                      "bytes":  5419,
+                      "sha256":  "a14539cc4bb6d73d849ffaaf66381277d30a7276512b67e83c527453df9958f8"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  7730,
+                      "sha256":  "f62bf94c75d9a60238b37ca2acf361390a731ff2c2c64e740a1d190972a2f7fc"
+                  },
+                  {
+                      "path":  "replication/README.md",
+                      "bytes":  2645,
+                      "sha256":  "45584577827daed3d195119e9004f760a71657b0fa56e48ee308119d1c4227ea"
+                  },
+                  {
+                      "path":  "replication/run-lean-probes.ps1",
+                      "bytes":  2353,
+                      "sha256":  "c39c5b4d73cdbed991395068f087744591d48cbf745163b4e1e4e77917eef98b"
+                  },
+                  {
+                      "path":  "replication/run-lean-probes.sh",
+                      "bytes":  1548,
+                      "sha256":  "f12a08e95bc31b0d26bad27ef25f3cb9c277162de6fd964472adf277d5681167"
+                  },
+                  {
+                      "path":  "replication/update-manifest.ps1",
+                      "bytes":  1775,
+                      "sha256":  "7c7ae69eede1d547cdf1d2a35abb0ba825305b68e73897d7a0f14042d48e49c2"
+                  },
+                  {
+                      "path":  "RESEARCH.md",
+                      "bytes":  5703,
+                      "sha256":  "a90f4f23c268d0bfc409465164ebb2f7692c1fdd65a8b30918c3b1ce1c50efc3"
+                  },
+                  {
+                      "path":  "SECURITY.md",
+                      "bytes":  771,
+                      "sha256":  "5650aa02a2a2db4986aae7bc7db4172efb8398d6096a029360af3225585e0d73"
+                  }
+              ]
+}
