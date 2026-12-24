@@ -9,7 +9,7 @@ This record covers the exact files in public snapshot v0.1. Logs were produced l
 - Date (UTC): 2026-12-24, run started 20:27:23 UTC
 - Operating system: Windows 10 Pro, version 10.0.19045, x64
 - Lean version: `Lean 4.35.0` (`lake --version`: `Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)`)
-- Snapshot identifier: pre-publication snapshot v0.1; per-file SHA-256 values are recorded in `PUBLIC_MANIFEST.json`. A Git commit hash will be added after the first push.
+- Snapshot identifier: public snapshot v0.1; initial publish commit `f0dea645abb0f1c1eed66f4400a044fc66effda5`; per-file SHA-256 values are recorded in `PUBLIC_MANIFEST.json`.
 - Run by: Ignat Makharynskyi (local machine; validation run executed by an AI agent under his instruction)
 
 ## Commands and results
@@ -85,4 +85,4 @@ Or run `replication/run-lean-probes.ps1` / `replication/run-lean-probes.sh` from
 
 - Tested by: Ignat Makharynskyi (AI-assisted run under his instruction)
 - Raw logs: retained locally by the author (not included because they contain machine paths)
-- Commit SHA: `[to be filled after first push]`
+- Initial publish commit: `f0dea645abb0f1c1eed66f4400a044fc66effda5` (2026-12-24)
