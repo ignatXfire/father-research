@@ -69,6 +69,9 @@ right goal setting, verification, and control over application.
 
 ## About the old snapshot in this repository
 
+The dated record of the transition from the earlier architecture to the
+current formulation, in my own words, is in [`TRANSITION.md`](TRANSITION.md).
+
 The Lean files in `probes/lean-core/` belong to an earlier FATHER
 architecture. They are an old version, not the current design and not its
 definition. The old architecture was an earlier attempt, not an ideal or

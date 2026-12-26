@@ -70,6 +70,10 @@ information in new domains faster. This is a technical potential, not a
 promise of specific dates or guaranteed results; it is realized with the
 right goal setting, verification, and control over application.
 
+## How the formulation changed
+
+The transition from the earlier architecture to the current formulation is recorded in my own dated words in [`TRANSITION.md`](TRANSITION.md): the first limitation I found (without an initial goal the system does not act), why the earlier architecture was not treated as final, and the current formulation.
+
 ## What is in this old snapshot
 
 This repository contains old Lean 4 probes only:

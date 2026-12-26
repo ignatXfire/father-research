@@ -6,8 +6,8 @@
                     "Ignat Makharynskyi (@ignatXfire)"
                 ],
     "license":  "Apache-2.0",
-    "file_count":  98,
-    "total_bytes":  428912,
+    "file_count":  99,
+    "total_bytes":  435263,
     "note":  "This manifest excludes itself. It records the public snapshot files, not any private databases, chats, or runtime data.",
     "files":  [
                   {
@@ -467,8 +467,8 @@
                   },
                   {
                       "path":  "README.md",
-                      "bytes":  4838,
-                      "sha256":  "6163173395af6133559694eee4757431419724d5d5986ba94b3201a06d1ded58"
+                      "bytes":  5178,
+                      "sha256":  "04c2a6988fe18ce13a59b22d8e6351a7c59016b64afd1f14598597ddbf1afc5f"
                   },
                   {
                       "path":  "replication/README.md",
@@ -492,13 +492,18 @@
                   },
                   {
                       "path":  "RESEARCH.md",
-                      "bytes":  4144,
-                      "sha256":  "f1907f45ce955fa509d921f070a02e666c2b6cd5b407f77f50bb4a719aef6133"
+                      "bytes":  4295,
+                      "sha256":  "9058db85a017b3690cd3ba0dfca10b54a2d2457c7009de41ce8c069fa88081bd"
                   },
                   {
                       "path":  "SECURITY.md",
                       "bytes":  864,
                       "sha256":  "82f983ba7c65e5eb1b9bf8de2d86b31d284c1c96fd978bd6d353276053bab926"
+                  },
+                  {
+                      "path":  "TRANSITION.md",
+                      "bytes":  5860,
+                      "sha256":  "f7373dfee9c16999c1e32dfa3cdde5332eb64524712eb7b73a87f87951aef2e2"
                   }
               ]
 }
