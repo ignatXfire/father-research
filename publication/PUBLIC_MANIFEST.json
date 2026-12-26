@@ -7,7 +7,7 @@
                 ],
     "license":  "Apache-2.0",
     "file_count":  99,
-    "total_bytes":  435263,
+    "total_bytes":  441491,
     "note":  "This manifest excludes itself. It records the public snapshot files, not any private databases, chats, or runtime data.",
     "files":  [
                   {
@@ -467,8 +467,8 @@
                   },
                   {
                       "path":  "README.md",
-                      "bytes":  5178,
-                      "sha256":  "04c2a6988fe18ce13a59b22d8e6351a7c59016b64afd1f14598597ddbf1afc5f"
+                      "bytes":  8292,
+                      "sha256":  "7c455a6ffaf8d6a06afe05ebb98988c9d426df73904dd1286b3073d0e088e290"
                   },
                   {
                       "path":  "replication/README.md",
@@ -492,8 +492,8 @@
                   },
                   {
                       "path":  "RESEARCH.md",
-                      "bytes":  4295,
-                      "sha256":  "9058db85a017b3690cd3ba0dfca10b54a2d2457c7009de41ce8c069fa88081bd"
+                      "bytes":  7409,
+                      "sha256":  "137b85df86d6f5ae82894b69dbcd66f58e75084ca9159ff4ad67044aca5e111a"
                   },
                   {
                       "path":  "SECURITY.md",

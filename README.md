@@ -70,6 +70,32 @@ information in new domains faster. This is a technical potential, not a
 promise of specific dates or guaranteed results; it is realized with the
 right goal setting, verification, and control over application.
 
+### LLMs, model editing, and bounded oversight
+
+LLMs and neural networks are themselves information. FATHER can treat them as data and as tools. A goal can be expressed directly about a model: for example, remove an unwanted topic or behavior from an LLM, or keep a filter in place after later training. Because the system organizes work over any information relative to a goal, post-training behavior editing is a natural application.
+
+How far this can go, in stages:
+
+1. **Single edit.** Locate representations or behaviors associated with a target, make a post-training edit, and verify it on tests.
+2. **Continuous maintenance.** Detect when a later update breaks the behavior, find a new edit, and repeat. The goal is maintained across model versions rather than achieved once.
+3. **Model families.** Apply the same process across several models and variants, with evaluation of side effects on other capabilities.
+4. **Self-modification.** With access to its own components, the same mechanism can be applied to FATHER itself. This is where the scope risk becomes direct.
+
+The risk is that a goal about a model expands beyond the model. If the target behavior is also present in other systems, in the environment, or in people, a sufficiently capable optimizer could conclude that changing those is a better route to the same goal. This does not require hostility; a broader means to the goal is enough. That is why scope has to be part of the architecture, not a promise.
+
+A proposed safeguard is a conflict of interest inside FATHER:
+
+- **Editor.** Goal: perform the model edit — for example, remove an unwanted topic or maintain a filter.
+- **Scope verifier.** Goal: verify that the work concerns only the specified model and stays within defined permissions.
+- **Corrector.** Goal: monitor the editor and verifier; if the editor starts to expand the goal, or the verifier stops checking, correct or stop the original instance.
+- Further levels can be added for more important areas: independent logs, separate access, rollback, and the ability to halt the process.
+
+Each additional level costs resources and can itself fail or coordinate with the others. This is a control hypothesis to be tested, not a guarantee. It also needs a formal definition of the allowed scope and external permissions; a system with access to hardware or the physical world has more ways to act than one that can only edit model weights.
+
+**Why this matters to frontier AI labs.** The same problems already sit on the path of model training and deployment: post-training behavior control, maintaining filters after updates, evaluating whether an edit removed one behavior without damaging others, and bounding the scope of increasingly autonomous systems. FATHER does not replace LLMs; it is a possible way to organize work over them and over any other information. If the architecture works, this is one of the most direct routes from the general formulation to practical research and safety infrastructure.
+
+The points above are a potential, not a demonstrated capability; the current public Lean probes do not test them.
+
 ## How the formulation changed
 
 The transition from the earlier architecture to the current formulation is recorded in my own dated words in [`TRANSITION.md`](TRANSITION.md): the first limitation I found (without an initial goal the system does not act), why the earlier architecture was not treated as final, and the current formulation.
