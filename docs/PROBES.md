@@ -1,6 +1,9 @@
-# Map of the Lean probes
+# Map of the old Lean probes
 
-Everything under `probes/lean-core/` is a Lean 4.35.0 workspace. It has no external Lake packages beyond Lean itself (see `lake-manifest.json`). Some source comments are in Russian; the public overview documents are in English.
+Everything under `probes/lean-core/` is a Lean 4.35.0 workspace from an
+earlier FATHER architecture (old version). It has no external Lake
+packages beyond Lean itself (see `lake-manifest.json`). Some source
+comments are in Russian; the public overview documents are in English.
 
 ## Trusted core
 
@@ -11,7 +14,7 @@ Everything under `probes/lean-core/` is a Lean 4.35.0 workspace. It has no exter
 | `father/Core/Update.lean` | Ordinary multiplicative update definitions. | Trusted-core candidate |
 | `father/Core/Simplicity.lean` | Simplicity/description cost helpers. | Trusted-core candidate |
 | `father/Core/EvidenceUpdate.lean` | Finite evidence update: canonical records, likelihood, states, pending cases. | Trusted-core candidate |
-| `father/Core/GoalNeutral.lean` | A formal statement that the same belief can be compatible with opposite actions. | Trusted-core candidate |
+| `father/Core/GoalNeutral.lean` | A formal statement about this old core: the same belief can be compatible with opposite actions. This is a property of the old code, not a claim about FATHER's goals. | Trusted-core candidate (old version) |
 
 The core is small by design. It is not a complete model of a mind and does not by itself choose what to compute next.
 

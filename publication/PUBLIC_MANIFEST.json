@@ -6,14 +6,14 @@
                     "Ignat Makharynskyi (@ignatXfire)"
                 ],
     "license":  "Apache-2.0",
-    "file_count":  106,
-    "total_bytes":  460193,
+    "file_count":  98,
+    "total_bytes":  428912,
     "note":  "This manifest excludes itself. It records the public snapshot files, not any private databases, chats, or runtime data.",
     "files":  [
                   {
                       "path":  ".github/ISSUE_TEMPLATE/research-finding.md",
-                      "bytes":  671,
-                      "sha256":  "03f860e8cbb680a87422519dda8ea1b510c37367cd6571409a7ca6c6f3b2af75"
+                      "bytes":  678,
+                      "sha256":  "656de668dd0df60269baf7e022c50f6411013ff58fddeddf3b7cc5a43ba66930"
                   },
                   {
                       "path":  ".github/PULL_REQUEST_TEMPLATE.md",
@@ -27,68 +27,28 @@
                   },
                   {
                       "path":  "AUTHORS.md",
-                      "bytes":  1304,
-                      "sha256":  "2f8d8bd97807a2c9bcfdb6f41559601667fa9914827a81b5f5924f0beb37518e"
+                      "bytes":  1356,
+                      "sha256":  "623c100c83b94cef07d5f8e73ceccd8b16fbb833a8b06610cfe4797d5aa1d5bd"
                   },
                   {
                       "path":  "CITATION.cff",
-                      "bytes":  966,
-                      "sha256":  "45400dca133bc0de2892d818d5062f44ac31521592556b4181ef0c811d501967"
+                      "bytes":  1133,
+                      "sha256":  "b5ae6dcc4236d83800797f4505b2e7a018e38b3a9c582ff0f9dd2bc82d8176ca"
                   },
                   {
                       "path":  "CLAIMS.md",
-                      "bytes":  8411,
-                      "sha256":  "fc8897fc5ba35f39aa0642c8dfb2d3d5e2d264c2c00328fa9623debe8a579ab3"
+                      "bytes":  7668,
+                      "sha256":  "bf5ee293f6f8e6ea8eae9274b9fa4e32f6c1c4c3c69640b5485ee2d3b78dd53a"
                   },
                   {
                       "path":  "CONTRIBUTING.md",
-                      "bytes":  1458,
-                      "sha256":  "9aea15464ad3a17d5f96032f635b0d96308423379f9b8b13c758e1a285e55906"
-                  },
-                  {
-                      "path":  "docs/PRINCIPLES.md",
-                      "bytes":  3610,
-                      "sha256":  "9f06afb92254c187102081cffac70ec73e339c4a13e115be57acd8b028371b7f"
+                      "bytes":  1501,
+                      "sha256":  "5bcd21787ab8777b10aad8c5cc2bda853ddced354fe73a862126f09305373744"
                   },
                   {
                       "path":  "docs/PROBES.md",
-                      "bytes":  3947,
-                      "sha256":  "54b9af933573f1b630cc54c5b9d8600f44540dae0955dd31e062b7911ae76765"
-                  },
-                  {
-                      "path":  "docs/source-ru/ANTI_IMPROVEMENT.md",
-                      "bytes":  3727,
-                      "sha256":  "4a56278e7e7404f1b502c22639b39ff244e348c902921315103bc9d2229a3f3b"
-                  },
-                  {
-                      "path":  "docs/source-ru/APPROVED_DECISIONS.md",
-                      "bytes":  5209,
-                      "sha256":  "db89d91f8aa348d1dbe094a2c1a9965b2e3d3b4d6536019680ceeff6b1db064e"
-                  },
-                  {
-                      "path":  "docs/source-ru/FORMAL_CLAIMS.md",
-                      "bytes":  2511,
-                      "sha256":  "1f4ddb2628d24f442a4211ded53c9f31792197a7a818628679f4ddc57a6201c1"
-                  },
-                  {
-                      "path":  "docs/source-ru/LOCKED_DECISIONS.md",
-                      "bytes":  1868,
-                      "sha256":  "838da4aa807ce65291136373cf7884e5ef848c01621a8249d70b7939cbd61c8c"
-                  },
-                  {
-                      "path":  "docs/source-ru/PHILOSOPHY.md",
-                      "bytes":  6917,
-                      "sha256":  "02820cfafff423c8327a59c2315a8256c226cc33aa728e324349d1cb1366756f"
-                  },
-                  {
-                      "path":  "docs/source-ru/PROOF_POLICY.md",
-                      "bytes":  1891,
-                      "sha256":  "8bb583aae22d5a4930f64697c7be5fcf50d9f3f2828bd661f0d0c74d14e7feb6"
-                  },
-                  {
-                      "path":  "docs/source-ru/TRUST_BOUNDARY.md",
-                      "bytes":  1630,
-                      "sha256":  "bf77a45defe2a4f81d84f68dcaa977b8bb57522758fad0939ffbcfa797d3beb3"
+                      "bytes":  4101,
+                      "sha256":  "fda1c7129bf58890c317390a7ea711c17004d80d3bc18e32ec3ce7a48a1f0b97"
                   },
                   {
                       "path":  "LICENSE",
@@ -97,13 +57,13 @@
                   },
                   {
                       "path":  "LIMITATIONS.md",
-                      "bytes":  4572,
-                      "sha256":  "3241c24b6e92fec840177e8c7f92b3ffab3836388c2538bc7361a88004284f84"
+                      "bytes":  4817,
+                      "sha256":  "f463d6163650f3639bab04ab034a58f0751679dcf7bd0c317333a32ac35449f7"
                   },
                   {
                       "path":  "PRIVACY.md",
-                      "bytes":  678,
-                      "sha256":  "504cfc2c4ec67d15f5dbe5faf2cb6450481dd271dcbe032a150d3b26c0b80f4d"
+                      "bytes":  694,
+                      "sha256":  "b4bf8f5313057dca5875b019ded2de8efa35da17cb66b74fd13c80d78ddce5b5"
                   },
                   {
                       "path":  "probes/lean-core/BoundedTests.lean",
@@ -497,18 +457,18 @@
                   },
                   {
                       "path":  "publication/SCOPE.md",
-                      "bytes":  1710,
-                      "sha256":  "87ba703dfcdcb0a3ffde3feb9ad8c214349b9968d4a20f7a7420b0a7e442aaf1"
+                      "bytes":  1941,
+                      "sha256":  "444ad1e275f23e79c5f5bd88375985186e6fa413c2c667e10703b36ace27cc69"
                   },
                   {
                       "path":  "publication/VALIDATION.md",
-                      "bytes":  5457,
-                      "sha256":  "8a22cb0dfb5fcd51c47a565792c89e088a3ff0e95fc54c6bf02db4fec3228515"
+                      "bytes":  5725,
+                      "sha256":  "8c5491176bb01c0726e04fee38f79c230289590f603d0b1b4ebe5dfff3fc0db3"
                   },
                   {
                       "path":  "README.md",
-                      "bytes":  7730,
-                      "sha256":  "f62bf94c75d9a60238b37ca2acf361390a731ff2c2c64e740a1d190972a2f7fc"
+                      "bytes":  4838,
+                      "sha256":  "6163173395af6133559694eee4757431419724d5d5986ba94b3201a06d1ded58"
                   },
                   {
                       "path":  "replication/README.md",
@@ -532,13 +492,13 @@
                   },
                   {
                       "path":  "RESEARCH.md",
-                      "bytes":  5703,
-                      "sha256":  "a90f4f23c268d0bfc409465164ebb2f7692c1fdd65a8b30918c3b1ce1c50efc3"
+                      "bytes":  4144,
+                      "sha256":  "f1907f45ce955fa509d921f070a02e666c2b6cd5b407f77f50bb4a719aef6133"
                   },
                   {
                       "path":  "SECURITY.md",
-                      "bytes":  771,
-                      "sha256":  "5650aa02a2a2db4986aae7bc7db4172efb8398d6096a029360af3225585e0d73"
+                      "bytes":  864,
+                      "sha256":  "82f983ba7c65e5eb1b9bf8de2d86b31d284c1c96fd978bd6d353276053bab926"
                   }
               ]
 }

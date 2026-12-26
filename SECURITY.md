@@ -1,6 +1,6 @@
 # Security and scope
 
-FATHER v0.1 is a research snapshot of Lean definitions, experiments, and tests. It is **not** a production system, not a sandbox, and not a security boundary.
+This repository contains an old research snapshot of Lean definitions, experiments, and tests from an earlier FATHER architecture. It is **not** a production system, not a sandbox, and not a security boundary. It is also not the current FATHER design.
 
 Do not rely on this repository to:
 

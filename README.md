@@ -1,88 +1,100 @@
-# FATHER
+# FATHER — early Lean probes (old version)
 
-**A research program on computational intelligence: how a finite computational process can discover the limits of its own representations and verification methods, revise them, and decide whether changing its own algorithms is worthwhile.**
+This repository preserves early Lean 4 probes from a previous FATHER
+architecture. It is a historical snapshot: not the current FATHER design,
+not its definition, and not the new fundamental architecture. The old
+architecture was an earlier attempt, not an ideal or final design. Some
+of this work may be reusable in the new design.
 
-Author: **Ignat Makharynskyi** ([@ignatXfire](https://github.com/ignatXfire)) · Status: research snapshot **v0.1** · License: [Apache-2.0](LICENSE) · Contact: ignatxfire@gmail.com
+## What FATHER is
 
----
+FATHER is a system I am building. In its full intended scope, it can take
+any information as input and organize its work over that information
+relative to a goal. Any information can be the goal — regardless of what
+the information is, how it is represented, its size, or how it is
+distributed.
 
-## The question
+In the course of work, the system can change its own representations,
+methods of processing information, and ways of working relative to the
+goal. The concrete architecture and the exact way this happens are not
+fixed in advance.
 
-Current computational systems are strong inside the representations we give them. I am interested in a different problem:
+## Approach
 
-> How can a finite computational process — limited by its own organization and by the information it has actually received — find out that its own way of representing, testing, or pursuing a goal is insufficient, revise it, and decide whether changing its own algorithms is worth the cost?
+Every architecture is a hypothesis. We have to poke a finger into the sky;
+what I control is how efficiently I do it. I combine intuition with a
+scientific and mathematical approach, probabilistic reasoning, and
+experiments. Biology, physics, and computer science can each contribute.
 
-This is not a question about adding another module to a language model. It is a question about the level at which a process organizes its information, generates and checks explanations, and changes the procedures it uses to investigate.
+## Potential and consequences
 
-## The limitation, stated first
+FATHER is not another model or a tool for one task. It is a system that,
+in its intended form, can take any information, organize work over it
+relative to a goal, and change its own ways of representing, processing,
+and checking. Because any information can serve as the goal, one
+architecture can in principle work on problems from different fields —
+from microelectronics to biology.
 
-**I do not know the final architecture.** I do not assume that a fixed goal `E` is necessary. Every architecture is a hypothesis.
+With the right design and use, the main consequence is faster and cheaper
+production of new knowledge. FATHER can become a general mechanism for
+finding better representations, methods, and solutions.
 
-We will have to guess into the unknown — *poke a finger into the sky* — and the real difference is how efficiently we make those guesses and how much each one teaches us. Earlier prototypes in this repository are **probes**, not a finished system, not a final ontology, and not evidence of general intelligence.
+What this can enable:
 
-## Method
+- **Processors and computation.** Search for the most efficient ways to
+  create processors, architectures, and manufacturing processes; analysis
+  of materials and bottlenecks; new chip designs and more economical
+  computation. Outcome: higher performance and lower energy per operation.
+- **Cost of computation.** More compact representations of data,
+  algorithms, and models; reuse of discovered structures; lower cost of
+  storage, transmission, training, and simulation. Freed computation and
+  energy can go to new problems.
+- **Information exchange.** New ways of encoding, compressing, and
+  transmitting information; compact representations and protocols; more
+  efficient use of memory, channels, and distributed systems.
+- **Science and biology.** Automation of part of the research cycle:
+  hypotheses, experiment design, data analysis, search for hidden
+  patterns. In biology and medicine — models of cells, molecules, and
+  diseases, and new targets for therapy; in physics and materials science
+  — new models and materials. The path from hypothesis to verified result
+  can become shorter.
+- **Engineering and automation.** Better solutions in design, logistics,
+  energy, robotics, and laboratory automation; turning uncertain problems
+  into concrete testable steps.
+- **Economy and society.** Cheaper research and development, more
+  efficient use of resources and energy, wider access to new technologies.
 
-- **Intuition** proposes candidate mechanisms.
-- **Mathematics** searches for necessary conditions, contradictions, and bounds.
-- **Computation and experiments** distinguish explanations.
-- **Probabilistic reasoning** handles what remains uncertain.
-- **Re-analysis** can revise the question itself.
+The main technical gain is not a single result but acceleration of the
+whole cycle: the system finds, verifies, and reuses ways of working with
+information in new domains faster. This is a technical potential, not a
+promise of specific dates or guaranteed results; it is realized with the
+right goal setting, verification, and control over application.
 
-Biology, physics, and computation are different voices carrying one story about reality. None of them owns the whole vocabulary.
+## What is in this old snapshot
 
-One thesis runs through the program: a system should discover through execution of data and interaction with external information when changing its own representations or algorithms is worthwhile — not be told by a hard-coded rule. Whether a fixed goal is required, and what could make self-modification beneficial rather than wasteful, remain open questions.
+This repository contains old Lean 4 probes only:
 
-## What is in this repository
+- finite evidence-update definitions, provenance, and checks;
+- a minimal lambda-style term language and executable checks;
+- finite search, DAG, structural-reuse, composition, and multi-context
+  experience experiments;
+- small finite test worlds and a 32×32 baseline;
+- a validation record for these old probes.
 
-| Path | What it contains |
-|---|---|
-| [`RESEARCH.md`](RESEARCH.md) | The research statement: question, method, thesis, open questions. |
-| [`CLAIMS.md`](CLAIMS.md) | Claim-to-evidence map: what the probes support, what they do not, and which command would test each claim. |
-| [`LIMITATIONS.md`](LIMITATIONS.md) | Scope and known limits of this snapshot. |
-| [`docs/PRINCIPLES.md`](docs/PRINCIPLES.md) | Working principles: observation ≠ state ≠ claim ≠ reality; provenance; no hidden reward or goal; trust boundary. |
-| [`docs/PROBES.md`](docs/PROBES.md) | Map of the Lean probes and what each area is for. |
-| [`probes/lean-core/`](probes/lean-core/) | A self-contained Lean 4.35.0 workspace: trusted core, minimal term language, search/reuse experiments, finite evidence updates, runtime kernels, and tests. |
-| [`publication/HISTORICAL_RESULTS.md`](publication/HISTORICAL_RESULTS.md) | Summary of earlier local runs, clearly separated from fresh validation in this snapshot. |
-| [`publication/VALIDATION.md`](publication/VALIDATION.md) | Reproduction record: **passed on 24 December 2026** for the commands listed there. |
-| [`replication/`](replication/) | Scripts to run the Lean probes and save the output. |
-| [`docs/source-ru/`](docs/source-ru/) | Selected earlier working notes in Russian, kept for provenance. |
+The implementation of these probes was AI-assisted under my direction.
+See [`RESEARCH.md`](RESEARCH.md), [`CLAIMS.md`](CLAIMS.md),
+[`LIMITATIONS.md`](LIMITATIONS.md), and [`docs/PROBES.md`](docs/PROBES.md).
 
-This snapshot contains the **Lean research workspace only**. It does not contain the later Rust/SQLite host, private databases, raw conversations, or the FATHER-2037 scenario work.
+## Validation of this old snapshot
 
-## What the Lean probes are
+On 24 December 2026 the old Lean workspace built and its listed checks
+passed: 134 checks across seven test programs, a 32×32 baseline result
+(`rotate 7`, cost 9), and the structural-reuse experiment (464 → 200
+bytes, no search speedup). See [`publication/VALIDATION.md`](publication/VALIDATION.md)
+and [`publication/HISTORICAL_RESULTS.md`](publication/HISTORICAL_RESULTS.md)
+for exact commands and scope.
 
-Under `probes/lean-core/`:
+## Author
 
-- `father/Core/` is the **trusted core**: observation/state/claim distinctions, provenance, finite evidence updates, goal-neutrality, simplicity accounting. It is meant to be small enough to inspect.
-- `father/Language/` contains a minimal lambda-style term language (`Term`), a typed DAG representation, and identity/codec helpers.
-- `father/Search/`, `father/Experiment/`, `father/Probability/`, `father/World/`, `father/Inference/`, `father/Experience/`, and `father/Continuous/` are **replaceable research layers**: enumerators, finite experiments, probability/certificate machinery, kernels, and test worlds.
-- Root `*.lean` files are executable entry points and tests. All targets are listed in `lakefile.lean`.
-
-The package has no external Lake dependencies beyond Lean 4.35.0. See [`probes/lean-core/README.md`](probes/lean-core/README.md) for commands.
-
-**Build status in this public snapshot:** verified on 24 December 2026. `lake build` completed successfully (28 jobs, 3 non-fatal warnings); the listed test targets passed: evidence 19, lambda 26, reuse 15, bounded 9, DAG 12, composition 21, experience 32. The `father_reuse` experiment reproduced the 464 → 200 byte reduction with no search speedup, and the 32×32 baseline completed with `rotate 7` / cost 9. Exact commands, output boundaries, and what was **not** run are in [`publication/VALIDATION.md`](publication/VALIDATION.md).
-
-## What this is not
-
-- Not an AGI, not a claim of general intelligence, and not a prediction about when AGI will appear.
-- Not an LLM wrapper, an agent product, or a ready-to-use application.
-- Not a completed probabilistic learning theory: several finite experiments are implemented, while the general learning loop and the full link from terms to observation probabilities remain open.
-- Not a claim that self-modification always helps. Preserving the current organization can be the right decision.
-- Not a production or security boundary where its claims have not been tested.
-
-## Historical probes, in one paragraph
-
-Earlier local runs reported a narrow structural-reuse result: in one tagged-JSON experiment, sharing a fragment across tasks reduced the description from 464 to 200 bytes, with **no demonstrated search speedup** (search ticks were slightly higher with the library). A proof-of-work specialization produced no valid block or demonstrated speedup in the recorded runs and is kept as a negative result. These are probes of the method, not the thesis. Details and boundaries are in [`publication/HISTORICAL_RESULTS.md`](publication/HISTORICAL_RESULTS.md) and [`CLAIMS.md`](CLAIMS.md).
-
-## How to inspect, cite, and challenge
-
-- Start with [`RESEARCH.md`](RESEARCH.md), then open [`CLAIMS.md`](CLAIMS.md) and the specific Lean files named there.
-- If you find a counterexample, a failed reproduction, or a claim that outruns its evidence, please open an issue with the exact file, command, and observed result. Negative results are part of the record.
-- Citation metadata is in [`CITATION.cff`](CITATION.cff).
-- This is a research snapshot, not a promise of active maintenance or of any particular response time. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
-
-## Author and provenance
-
-Research direction, method, thesis, and evaluation criteria: **Ignat Makharynskyi**. Formal and software implementation in the probes was AI-assisted under his direction. This boundary is stated so that readers do not attribute generated code to the author as hand-written work. See [`AUTHORS.md`](AUTHORS.md).
-
-If this direction produces something real, it will be because the questions became calculations and the calculations survived attempts to break them. That is the standard this repository is trying to make possible.
+Ignat Makharynskyi · [@ignatXfire](https://github.com/ignatXfire) ·
+Apache-2.0 · contact: ignatxfire@gmail.com

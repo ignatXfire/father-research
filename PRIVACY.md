@@ -1,6 +1,6 @@
 # Privacy and publication boundaries
 
-This repository is a curated public research snapshot. It intentionally does **not** include:
+This repository is a curated old public snapshot of early Lean probes. It intentionally does **not** include:
 
 - private conversations, exported chat histories, or family/personal information;
 - local file-system paths, workstation inventories, credentials, tokens, or keys;

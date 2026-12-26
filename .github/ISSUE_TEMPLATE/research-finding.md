@@ -8,7 +8,7 @@ assignees: []
 
 ## What did you test or challenge?
 
-<!-- Claim ID from CLAIMS.md, file path, or research question. -->
+<!-- Claim ID from CLAIMS.md, file path, or item in the old snapshot. -->
 
 ## What did you expect?
 

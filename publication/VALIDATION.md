@@ -2,7 +2,9 @@
 
 **Status: PASSED for the commands listed below (24 December 2026).**
 
-This record covers the exact files in public snapshot v0.1. Logs were produced locally; raw logs contain machine-specific paths and are not included in the public repository. The results below are a faithful summary; the full raw logs are retained by the author.
+This validation applies to the old Lean workspace files, which are unchanged in this snapshot. The README/RESEARCH/CLAIMS wording was updated on 26 December 2026 to identify this repository correctly as an old version and to state the current formulation of FATHER.
+
+This record covers the exact files in the old Lean snapshot. Logs were produced locally; raw logs contain machine-specific paths and are not included in the public repository. The results below are a faithful summary; the full raw logs are retained by the author.
 
 ## Environment
 

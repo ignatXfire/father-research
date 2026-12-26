@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "If you use or discuss this research snapshot, please cite it using the metadata below."
+message: "If you use or discuss this old Lean snapshot, please cite it using the metadata below."
 type: software
-title: "FATHER: research statement and executable Lean probes (v0.1)"
-abstract: "A research program on computational intelligence: how a finite computational process can discover the limits of its own representations and verification methods, revise them, and decide whether changing its own algorithms is worthwhile. This snapshot contains the research statement, claim-to-evidence map, limits, and selected Lean 4 probes."
+title: "FATHER — early Lean probes (old version)"
+abstract: "Early Lean 4 probes from a previous FATHER architecture, kept as an old historical snapshot. FATHER is a system whose full intended scope is to accept any information as input and organize its work over that information relative to a goal, where any information can be the goal; in the course of work it can change its own representations, methods of processing information, and ways of working relative to the goal. This repository contains the old probes and their validation record, not the current FATHER design."
 authors:
   - family-names: Makharynskyi
     given-names: Ignat
@@ -13,6 +13,7 @@ date-released: "2026-12-24"
 url: "https://github.com/ignatXfire/father-research"
 license: "Apache-2.0"
 keywords:
+  - FATHER
   - computational intelligence
   - self-improving systems
   - formal methods

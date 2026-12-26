@@ -1,6 +1,6 @@
 # Contributing and criticism
 
-This is a research snapshot, not a product with a roadmap or a support team. There is no promise to respond to every issue, merge every pull request, or keep the snapshot actively maintained.
+This is an old technical snapshot, not a product with a roadmap or a support team. It is not the current FATHER design. There is no promise to respond to every issue, merge every pull request, or keep the snapshot actively maintained.
 
 What is genuinely useful:
 
